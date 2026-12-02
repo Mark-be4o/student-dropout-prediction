@@ -1,5 +1,4 @@
 tensorflow
-xgboost
 scikit-learn
 pandas
 plotly
