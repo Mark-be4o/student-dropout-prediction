@@ -70,6 +70,10 @@ Place `academic_success_sample.csv` next to the notebook (in Google Colab the no
 - Use the full UCI dataset (4,424 students) for more stable estimates, and cross-validation instead of a single split.
 - Tune the architecture and thresholds to improve `Enrolled` precision.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
